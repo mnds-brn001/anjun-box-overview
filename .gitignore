@@ -1,0 +1,5 @@
+# Placeholder tree only
+*.xlsx
+__pycache__/
+.venv/
+
